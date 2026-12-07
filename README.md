@@ -1,4 +1,4 @@
-# V_A_D_W_G-2017
+# VADWG
 
 **Vagrant · Ansible · Docker · Weave · Go**
 
